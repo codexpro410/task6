@@ -1,0 +1,53 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+.page{
+    background: #eee;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-areas:
+    "head head head head head "
+    "nav  sec sec sec sec "
+    "footer footer footer footer footer "
+    ;
+    height: 100vh;
+    grid-template-rows:auto 1fr auto ;
+}
+header{
+    background-color: blueviolet;
+    color: aliceblue;
+    text-align:center;
+    grid-area: head;
+}
+nav{
+    background-color: blueviolet;
+    color: aliceblue;
+    grid-area: nav;
+
+
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+        display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+section{
+    background-color: rgb(40, 21, 57);
+    color:aliceblue;
+    grid-area: sec;
+
+}
+footer{
+    background-color: rgb(40, 21, 57);
+    color:aliceblue;
+    text-align:center;
+    grid-area: footer;
+
+}
+.search{
+    padding: 0;
+}
